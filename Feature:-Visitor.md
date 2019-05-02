@@ -19,7 +19,7 @@ _@overrides_
 * @PutMapping(value = {"/{id}", "/{id}/"}) - Altera informações de um visitante.
 * @GetMapping(value = {"/{id}/exists"}) – Verifica se um visitante existe.
 * @GetMapping(value = {"/{id}"}) – Retorna as informações de um determinado visitante.
-* @DeleteMapping(value = {"/{id}", "/{id}/"}) - Atualiza o campo _deleteDate do visitante.
+* @DeleteMapping(value = {"/{id}", "/{id}/"}) - Atualiza o campo _deleteDate_ do visitante.
 
 Funcionalidades especificas
 * @GetMapping(value = {"/my-visitors"}) - 
