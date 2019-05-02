@@ -11,6 +11,7 @@ O recurso possui como Endpoint **/visitors/**
 As funcionalidades são definidas de acordo com o tipo de autorização de perfil:
 
 Perfis com autorização **MANAGE_VISITORS**:
+
 _@overrides_
 * @GETMapping(value = {"/"}) - Retorna a lista de todas as visitas ativas. 
 * GET /count/ – Retorna o total de visitas ativas.
