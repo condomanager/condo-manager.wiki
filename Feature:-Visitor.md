@@ -13,14 +13,13 @@ As funcionalidades são definidas de acordo com o tipo de autorização de perfi
 Perfis com autorização **MANAGE_VISITORS**:
 
 _@overrides_
-* @GETMapping(value = {"/"}) - Retorna a lista de todas as visitas ativas. 
-* GET /count/ – Retorna o total de visitas ativas.
-* POST / - Cadastrar uma nova visita.
-* GET /{id}/exists – Verifica se uma visita existe.
-* GET /{id} – Retorna as informações de uma determinada visita.
+* @GetMapping(value = {"/"}) - Retorna a lista de todos visitantes cadastrados. 
+* @GetMapping(value = {"/count/"}) – Retorna o total de visitantes cadastrados.
+* @PostMapping(value = {"/"}) - Cadastra um novo visitante.
+* @PutMapping(value = {"/{id}", "/{id}/"}) - Altera informações de um visitante.
+* @GetMapping(value = {"/{id}/exists"}) – Verifica se um visitante existe.
+* @GetMapping(value = {"/{id}"}) – Retorna as informações de um determinado visitante.
+* @DeleteMapping(value = {"/{id}", "/{id}/"}) - Atualiza o campo _deleteDate do visitante.
 
-Funcionalidades especificas: Todas armazenam Date() da ação
-* PUT /{id}/authorize/ – Autorizar de entrada de uma visita.
-* PUT /{id}/deny/ – Negar entrada de uma visita. 
-* PUT /{id}/cancel/ – Cancelar uma visita.
-* PUT /{id}/close/ – Registrar a saída de uma visita.
+Funcionalidades especificas
+* @GetMapping(value = {"/my-visitors"}) - 
