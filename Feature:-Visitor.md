@@ -1,13 +1,21 @@
-# Recurso Visitor
+# Feature: **Visitor**
 
-Este é o recurso responsável pelo gerenciamento dos dados referentes aos visitantes do condomínio. São considerados visitantes todas as pessoas que necessitam acessar as dependências do condomínio e não possuem status de morador, proprietário ou funcionário.
+This resource is responsible for manages all data regarding visitors to the condominium. 
 
-Assim, temos a funcionalidade que gerencia todos os aspectos relacionados aos **visitantes**.
+## Who is a **Visitor**?
+All persons who need access to the dependencies of the condominium but doesn't have employee or dweller status are considered as a visitor.
 
-## Funcionalidades
+## Key Resource Requirements
+* All Visitor must be linked to a residence;
+* The residence's id informed by JSON should respect a previsous residence's id;
+* All visitor must have at least a name; 
+* It's possible to create a visitor with or without document;
+* A visitor created by a dweller receives authorization to enter automatically
 
-O recurso possui como Endpoint **/visitors/** 
+## Functionalitys
+Main Endpoint:  **/visitors/** 
 
+For each endpoint mapped usining 
 As funcionalidades são definidas de acordo com o tipo de autorização de perfil:
 
 Perfis com autorização **MANAGE_VISITORS**:
