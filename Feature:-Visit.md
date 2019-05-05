@@ -74,7 +74,7 @@ It's not allowed to modify a visit, the way to fix a visit is using @Delete.
 
 ## **4. Delete a visit**
 ```java
-@DeleteMapping(value = {"/{id}", "/{id}/"}, produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
+@DeleteMapping(value = {"/{id}", "/{id}/"},produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 ```
 No visits are physically deleted from the system. The delete action performs an update of the information by adding the timestamp of the action in the field `_deleteDate_`
 
