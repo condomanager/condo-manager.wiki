@@ -57,7 +57,7 @@ or
 ```
 No visitor are physically deleted from the system. The delete action performs an update of the information by adding the timestamp of the action in the field `_deleteDate_`
 
-## **4. List the visitors of the user logged in **
+## **4. List the visitors of the user logged in**
 ```java
 @GetMapping(value = {"/my-visitors"}, produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 ```
