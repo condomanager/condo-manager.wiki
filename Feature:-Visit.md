@@ -25,15 +25,17 @@ A visit could recevie five types of Dates, each one represents a status accordin
 
 The rules defined to alow each action of status is based on the table below:
 
-| ...       | AuthorizeDate | CloseDate | DenyDate | DeleteDate |
-| :---      | :---          | :---      | :---     | :---       |
-| Authorize | Null          | Null      | Null     | Null       |
-| Close     | True          | Null      | Null     | Null       |
-| Deny      | Null          | Null      | Null     | Null       |
-| Delete    | Any           | Null      | Any      | Null       |
+|Action/Date    | AuthorizeDate | CloseDate | DenyDate | DeleteDate |
+| :---          | :---          | :---      | :---     | :---       |
+| **Authorize** | Null          | Null      | Null     | Null       |
+| **Close**     | True          | Null      | Null     | Null       |
+| **Deny**      | Null          | Null      | Null     | Null       |
+| **Delete**    | Any           | Null      | Any      | Null       |
     
 An Anthorize and a Deny action only happen if all other dates are `Null`. 
+
 A Close action can't happen if there isn't a prefatore anthorizeDate, so a close only happen if there is a Authorize date and the DenyDate and the DeleteDate are `Null`.
+
 The Delete action can happen only if a visit wasn't closed or deleted before. Doesn't matter if has or hasn't an AuthorizeDate or a DenyDate.
 
 ## Let's talk about the funcionalities
