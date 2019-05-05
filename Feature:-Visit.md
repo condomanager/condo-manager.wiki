@@ -1,6 +1,7 @@
 The **Visit feature** allows the registration of all visits made to the condominium owners. 
 
 In this way, this resource creates a list of visits authorized and denied, allowing total control of the entrances of people outside the condominium.
+
 According to the condominium rule, a visit must be authorized by the resident, this action will be registered by the concierge.
 
 # What is a **visit**?
@@ -60,6 +61,7 @@ Retrieve all visits using the parameters from `_defaultSearchParameters_`, visit
 @PostMapping(value = {"", "/"}, produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 ```
 Create a new visit using the validating rules from `_validateRequestDataForCreate_`. 
+
 Each visit must have a visitor's id informed, so the feature works with two possibilities:
 1.  Pre-registered visitor: the concierge will choose from a list the visitor and save the visit;
 2.  New visitor: the concierge informs the name of the visitor.
