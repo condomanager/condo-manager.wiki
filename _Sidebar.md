@@ -1,7 +1,10 @@
 * [Home](https://github.com/condomanager/condo-manager/wiki)
-  * Parameters
-* Features
-  * [Basic](https://github.com/condomanager/condo-manager/wiki/Basic-Feature-for-all-System)
+  * API architecture
+  * Security profiles
+* Resources
+  * [Basic](https://github.com/condomanager/condo-manager/wiki/Feature:-Basics)
   * [Profile](https://github.com/condomanager/condo-manager/wiki/Feature:-Profile)
-  * [Visit](https://github.com/condomanager/condo-manager/wiki/Feature:-Visit)
+  * [Residence Group](https://github.com/condomanager/condo-manager/wiki/Feature:-Residence Group)
+  * [Residence](https://github.com/condomanager/condo-manager/wiki/Feature:-Residence)
   * [Visitor](https://github.com/condomanager/condo-manager/wiki/Feature:-Visitor)
+  * [Visit](https://github.com/condomanager/condo-manager/wiki/Feature:-Visit)
